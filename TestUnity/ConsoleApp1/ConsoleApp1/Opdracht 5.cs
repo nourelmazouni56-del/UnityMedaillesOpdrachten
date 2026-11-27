@@ -8,9 +8,12 @@ namespace ConsoleApp1
 {
     internal class Opdracht_5
     {
-        public void Run()
+        public void tafelVanVijf()
         {
-
+            for (int i = 1; i <= 10; i++)
+            {
+                Console.WriteLine(i + " x 5 = " + (i * 5));
+            }
         }
     }
 }
