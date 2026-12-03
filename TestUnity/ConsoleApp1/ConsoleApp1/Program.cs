@@ -10,8 +10,7 @@ namespace ConsoleApp1
     {
         static void Main(string[] args)
         {
-            Opdracht_1 opdracht1 = new Opdracht_1();
-            opdracht1.Run();
+            new Opdracht_3().Start();
         }
     }
 }

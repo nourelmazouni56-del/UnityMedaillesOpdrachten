@@ -5,32 +5,29 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace ConsoleApp1
+internal class Opdracht_2
 {
-    public class Opdracht_2
+    public void Start()
     {
-        public void Run()
+        Console.WriteLine("Ik wordt wakker in mijn huis, wat ga ik doen?");
+
+        int Keuze = int.Parse(Console.ReadLine());
+        if (Keuze == 1)
         {
-            Console.WriteLine("Ik wordt wakker in mijn huis, wat ga ik doen?");
 
-            int Keuze = int.Parse(Console.ReadLine());
-            if (Keuze == 1)
-            {
-
-                Console.WriteLine("Ik zit te eten!");
+            Console.WriteLine("Ik zit te eten!");
 
 
-            }
-            else if (Keuze == 2)
-            {
+        }
+        else if (Keuze == 2)
+        {
 
-                Console.WriteLine("Je eet iets over de datum, maar je wordt niet ziek, dus je wint!");
+            Console.WriteLine("Je eet iets over de datum, maar je wordt niet ziek, dus je wint!");
 
-            }
-            else if (Keuze == 3)
-            {
-                Console.WriteLine("Je eet iets over de datum, maar je wordt wel ziek, dus je wint niet!");
-            }
+        }
+        else if (Keuze == 3)
+        {
+            Console.WriteLine("Je eet iets over de datum, maar je wordt wel ziek, dus je wint niet!");
         }
     }
 }

@@ -4,16 +4,13 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace ConsoleApp1
+internal class Opdracht_5
 {
-    internal class Opdracht_5
+    public void Start()
     {
-        public void tafelVanVijf()
+        for (int i = 1; i <= 10; i++)
         {
-            for (int i = 1; i <= 10; i++)
-            {
-                Console.WriteLine(i + " x 5 = " + (i * 5));
-            }
+            Console.WriteLine(i + " x 5 = " + (i * 5));
         }
     }
 }
